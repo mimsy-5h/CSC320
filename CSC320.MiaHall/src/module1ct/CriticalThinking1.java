@@ -1,0 +1,14 @@
+package module1ct;
+
+public class CriticalThinking1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.out.println("Olive Branch Grill");
+		
+		
+
+	}
+
+}
