@@ -6,7 +6,8 @@ public class CriticalThinking1 {
 		// TODO Auto-generated method stub
 		
 		System.out.println("Olive Branch Grill");
-		
+		System.out.println("6583 S Parker Rd. Ste 100");
+		System.out.println("Centennial, CO 80016");
 		
 
 	}
