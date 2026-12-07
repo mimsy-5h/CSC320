@@ -32,7 +32,9 @@ public class GroceryBill {
 		System.out.printf("The total of the grocery bills for the past four weeks is: $%.2f.%n", total);
 		System.out.printf("The average of the past four weeks of grocery bills is: $%.2f.%n", average);
 		System.out.printf("With the coupon, the total of the past four weeks of grocery bills is: $%.2f.%n", discountedTotal);
-		System.out.printf("With the coupon, the average grocery costs for the past four weeks is: $%.2f.%n", discountedAverage);
+		System.out.printf("With the coupon, the average grocery costs for the past four weeks is: $%.2f.%n%n", discountedAverage);
+		
+		System.out.println("Thanks for using the Grocery Bill Calculator.");
 		
 		  		
 		  		
