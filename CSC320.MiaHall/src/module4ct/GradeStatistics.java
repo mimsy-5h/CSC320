@@ -6,6 +6,7 @@ public class GradeStatistics {
 
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in);
+		System.out.println("Welcome to the Grade Statistics Calculator");
 		int counter = 10;
 		double gradeSum = 0.0;
 		double maximum = 0.0;
@@ -36,6 +37,8 @@ public class GradeStatistics {
 		System.out.printf("Average: %.2f%n", average);
 		System.out.println("Maximum: " + maximum);
 		System.out.println("Minimum: " + minimum);
+		
+		System.out.println("Thanks for using the Grade Statistics Calculator");
 
 	}
 
